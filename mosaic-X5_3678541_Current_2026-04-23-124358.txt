@@ -1,0 +1,25 @@
+setDataInOut, DSK1, , none
+setSBFOutput, Stream1, IPS1
+setSBFOutput, Stream2, DSK1
+setSBFOutput, Stream1, , BaseVectorGeod+PVTGeodetic+PosCovGeodetic+VelCovGeodetic+PosLocal
+setSBFOutput, Stream2, , MeasEpoch+MeasExtra+GEORawL1+GPSNav+GPSIon+GPSUtc+GLONav+GLOTime+GALNav+GALIon+GALUtc+GALGstGps+GEONav+PVTGeodetic+GPSCNav+ExtEvent+DiffCorrIn+ReceiverSetup+Commands+Comment+BDSNav+QZSNav+Meas3Ranges+BDSIon+BDSUtc
+setSBFOutput, Stream1, , , sec1
+setSBFOutput, Stream2, , , sec1
+setUSBInternetAccess, on
+setIPServerSettings, IPS1, 1234
+setNtripSettings, NTR1, Client
+setNtripSettings, NTR1, , 'crtk.net'
+setNtripSettings, NTR1, , , , 'centipede'
+setNtripSettings, NTR1, , , , , 'F9L2KEAIO5LEDE20NBI061O5VS5Q3C50ZGQ8SQXW'
+setNtripSettings, NTR1, , , , , , 'NEAR'
+setPVTMode, , , Geodetic1
+setStaticPosGeodetic, Geodetic1, 46.164675120
+setStaticPosGeodetic, Geodetic1, , -0.948852020
+setStaticPosGeodetic, Geodetic1, , , 63.8474
+setGeodeticDatum, ETRS89
+setPPSParameters, , , , UTC
+setAntennaOffset, Main, , , , 'ADVNULLANTENNA'
+setMarkerParameters, 'LCRO'
+setSignalTracking, GPSL1CA+GPSL1PY+GPSL2PY+GPSL2C+GPSL5+GLOL1CA+GLOL2P+GLOL2CA+GLOL3+GALL1BC+GALE6BC+GALE5a+GALE5b+GALE5+GEOL1+GEOL5+BDSB1I+BDSB2I+BDSB3I+BDSB1C+BDSB2a+BDSB2b+QZSL1CA+QZSL2C+QZSL5+QZSL1CB+NAVICL5
+setFileNaming, DSK1, IGS15M
+setFileNaming, DSK1, , 'log_patch'
